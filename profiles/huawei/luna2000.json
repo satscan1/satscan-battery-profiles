@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "huawei.luna2000",
+  "brand": "huawei",
+  "model": "LUNA2000",
+  "connections": [
+    {
+      "id": "integration",
+      "integrations": [
+        "huawei_solar"
+      ],
+      "device_match": "(^|_)batteries($|_)",
+      "dc_measurement": true,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": [
+            "storage_state_of_capacity",
+            "state_of_capacity"
+          ],
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "%"
+        },
+        "power_dc": {
+          "domain": "sensor",
+          "key": [
+            "storage_charge_discharge_power",
+            "battery_charge_discharge_power"
+          ],
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "W",
+          "charge_sign": "plus"
+        },
+        "energy_charged": {
+          "domain": "sensor",
+          "key": "storage_total_charge",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kWh",
+          "optional": true
+        },
+        "energy_discharged": {
+          "domain": "sensor",
+          "key": "storage_total_discharge",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kWh",
+          "optional": true
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "5_s0",
+      "name": "LUNA2000-5-S0",
+      "capacity": {
+        "nominal_kwh": 5.0,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Huawei LUNA2000-S0 data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Huawei LUNA2000-S0 data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Huawei LUNA2000-S0 data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "10_s0",
+      "name": "LUNA2000-10-S0",
+      "capacity": {
+        "nominal_kwh": 10.0,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Huawei LUNA2000-S0 data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Huawei LUNA2000-S0 data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Huawei LUNA2000-S0 data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "15_s0",
+      "name": "LUNA2000-15-S0",
+      "capacity": {
+        "nominal_kwh": 15.0,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Huawei LUNA2000-S0 data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Huawei LUNA2000-S0 data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Huawei LUNA2000-S0 data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    }
+  ]
+}
