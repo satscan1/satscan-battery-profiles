@@ -1,0 +1,65 @@
+name: New device
+description: A battery that is missing from the list of battery profiles.
+title: "[New device] "
+labels: ["new-device"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to make the list complete. Please fill in what you know and leave the rest empty.
+        **Do not paste anything personal**: no entity ids of your home, names, addresses, IP or MAC addresses, tokens. Only the last part of a sensor name is needed (for example `battery_state_of_charge`).
+        A number that a source of the manufacturer confirms is frozen: reports cannot change it. If reports contradict each other and no factory source is found, the field stays empty and this report gets the label `tegenstrijdig` (see CONTRIBUTING.md).
+        For a question, [Discord](https://discord.gg/eASY4eu7rF) is quicker.
+  - type: input
+    id: brand
+    attributes:
+      label: Brand
+      placeholder: "Example brand"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model and version
+    validations:
+      required: true
+  - type: input
+    id: integration
+    attributes:
+      label: The Home Assistant integration that gives the sensors
+      description: The name of the integration (Settings → Devices & services), for example ESPHome, Modbus or the name of an app.
+    validations:
+      required: true
+  - type: textarea
+    id: sensors
+    attributes:
+      label: The sensors, only the last part of each name
+      description: "One per line: charge level in %, battery power in W (and whether plus means charging), AC power, the two energy counters (energy in, energy out in kWh), temperature."
+      placeholder: |
+        charge level: ...
+        battery power: ...
+        AC power: ...
+        energy in: ...
+        energy out: ...
+  - type: dropdown
+    id: side
+    attributes:
+      label: Which side does the battery power sensor measure?
+      options:
+        - The battery side (DC)
+        - The AC side (inverter or grid side)
+        - I do not know
+    validations:
+      required: true
+  - type: textarea
+    id: specs
+    attributes:
+      label: Capacity, reserve and warranty
+      description: What the manufacturer says (rated capacity in kWh, usable part or depth of discharge, warranty in years and cycles, and the capacity left after those cycles). A link to the data sheet helps.
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Check
+      options:
+        - label: There is nothing personal in what I wrote.
+          required: true
