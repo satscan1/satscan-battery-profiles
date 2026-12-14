@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "anker.solarbank",
+  "brand": "anker",
+  "model": "Solarbank",
+  "connections": [
+    {
+      "id": "official",
+      "integrations": [
+        "anker_solix_official"
+      ],
+      "dc_measurement": true,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": "battery_soc",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "%"
+        },
+        "power_dc_charge": {
+          "domain": "sensor",
+          "key": "battery_charging_power",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ]
+        },
+        "power_dc_discharge": {
+          "domain": "sensor",
+          "key": "battery_discharging_power",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ]
+        },
+        "energy_charged": {
+          "domain": "sensor",
+          "key": "cumulative_charge_energy",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kWh",
+          "optional": true
+        },
+        "energy_discharged": {
+          "domain": "sensor",
+          "key": "cumulative_discharge_energy",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kWh",
+          "optional": true
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "max_ac",
+      "name": "Max AC",
+      "match": "max_?ac",
+      "capacity": {
+        "nominal_kwh": 7.0,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 10000,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Anker SOLIX data sheet Solarbank Max AC",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Anker SOLIX data sheet Solarbank Max AC",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Anker SOLIX data sheet Solarbank Max AC",
+          "date": "2026-12-14"
+        },
+        "cycles": {
+          "source": "Anker SOLIX data sheet Solarbank Max AC",
+          "date": "2026-12-14"
+        }
+      }
+    }
+  ]
+}
