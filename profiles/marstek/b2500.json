@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "marstek.b2500",
+  "brand": "marstek",
+  "model": "B2500",
+  "notes": {
+    "en": "Test support. V2 reports battery voltage and current, and the monitor multiplies them into DC power. V1 does not report them: it cannot be measured yet.",
+    "nl": "Testondersteuning. V2 meldt batterijspanning en -stroom, de monitor vermenigvuldigt ze tot DC-vermogen. V1 meldt ze niet: nog niet te meten.",
+    "de": "Testunterstützung. V2 meldet Batteriespannung und -strom, der Monitor multipliziert sie zur DC-Leistung. V1 meldet sie nicht: noch nicht messbar."
+  },
+  "connections": [
+    {
+      "id": "voltage_current",
+      "integrations": [],
+      "dc_measurement": true,
+      "dc_power_source": "voltage_times_current",
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "pattern": "state_of_charge|(^|_)soc($|_)|battery_level|battery_percent",
+          "unit": "%"
+        },
+        "voltage_dc": {
+          "domain": "sensor",
+          "pattern": "(host_)?battery_voltage",
+          "unit": "V"
+        },
+        "current_dc": {
+          "domain": "sensor",
+          "pattern": "(host_)?battery_current",
+          "unit": "A"
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "v2",
+      "name": "V2",
+      "match": "b2500",
+      "capacity": {
+        "nominal_kwh": 2.24,
+        "reserve_kwh": 0.224
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 6000,
+        "eol_pct": 80
+      }
+    },
+    {
+      "id": "v1",
+      "name": "V1",
+      "dc_measurement": false,
+      "capacity": {
+        "nominal_kwh": null,
+        "reserve_kwh": null
+      },
+      "warranty": {
+        "years": null,
+        "cycles": null,
+        "eol_pct": null
+      }
+    }
+  ]
+}

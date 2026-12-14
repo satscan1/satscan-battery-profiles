@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "id": "marstek.venus_e",
+  "brand": "marstek",
+  "model": "Venus E",
+  "connections": [
+    {
+      "id": "modbus",
+      "integrations": [],
+      "dc_measurement": true,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": "marstek_battery_state_of_charge",
+          "unit": "%"
+        },
+        "power_dc": {
+          "domain": "sensor",
+          "key": "marstek_battery_power",
+          "unit": "W",
+          "charge_sign": "plus"
+        },
+        "energy_charged": {
+          "domain": "sensor",
+          "key": "marstek_total_charging_energy",
+          "unit": "kWh",
+          "optional": true
+        },
+        "energy_discharged": {
+          "domain": "sensor",
+          "key": "marstek_total_discharging_energy",
+          "unit": "kWh",
+          "optional": true
+        },
+        "power_ac": {
+          "domain": "sensor",
+          "key": "marstek_ac_power",
+          "unit": "W",
+          "optional": true
+        },
+        "temperature": {
+          "domain": "sensor",
+          "key": "marstek_min_cell_temperature",
+          "unit": "°C",
+          "optional": true
+        }
+      }
+    },
+    {
+      "id": "local_api",
+      "integrations": [
+        "marstek_local_api"
+      ],
+      "dc_measurement": null,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": "battery_soc",
+          "match": "unique_id_end",
+          "unit": "%"
+        },
+        "power_dc": {
+          "domain": "sensor",
+          "key": "battery_power",
+          "match": "unique_id_end",
+          "unit": "W",
+          "charge_sign": "plus"
+        },
+        "temperature": {
+          "domain": "sensor",
+          "key": "battery_temperature",
+          "match": "unique_id_end",
+          "unit": "°C",
+          "optional": true
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "v4",
+      "name": "v4",
+      "match": "venus_?e_?(v_?4|4_0)",
+      "capacity": {
+        "nominal_kwh": 5.024,
+        "reserve_kwh": 0.603
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 10000,
+        "eol_pct": 80
+      }
+    },
+    {
+      "id": "max",
+      "name": "Max",
+      "match": "venus_?e_?max",
+      "capacity": {
+        "nominal_kwh": 10.048,
+        "reserve_kwh": 1.005
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 10000,
+        "eol_pct": 80
+      }
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "match": "venus_?e_?pro",
+      "capacity": {
+        "nominal_kwh": 2.08,
+        "reserve_kwh": 0.208,
+        "per_pack": true
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 10000,
+        "eol_pct": 80
+      }
+    },
+    {
+      "id": "v3",
+      "name": "v3",
+      "match": "vnse3|venus_?e_?(v_?3|3_0|gen_?3)",
+      "capacity": {
+        "nominal_kwh": 5.12,
+        "reserve_kwh": 0.51
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 6000,
+        "eol_pct": 80
+      }
+    },
+    {
+      "id": "v1_v2",
+      "name": "v1 / v2",
+      "match": "(^|_)hmg($|_)|venus_?e_?(v_?[12]|2_0)",
+      "capacity": {
+        "nominal_kwh": 5.12,
+        "reserve_kwh": 0.51
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 6000,
+        "eol_pct": 80
+      }
+    }
+  ]
+}

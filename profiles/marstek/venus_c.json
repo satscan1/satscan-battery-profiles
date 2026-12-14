@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "marstek.venus_c",
+  "brand": "marstek",
+  "model": "Venus C",
+  "connections": [
+    {
+      "id": "modbus",
+      "integrations": [],
+      "dc_measurement": true,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": "marstek_battery_state_of_charge",
+          "unit": "%"
+        },
+        "power_dc": {
+          "domain": "sensor",
+          "key": "marstek_battery_power",
+          "unit": "W",
+          "charge_sign": "plus"
+        },
+        "energy_charged": {
+          "domain": "sensor",
+          "key": "marstek_total_charging_energy",
+          "unit": "kWh",
+          "optional": true
+        },
+        "energy_discharged": {
+          "domain": "sensor",
+          "key": "marstek_total_discharging_energy",
+          "unit": "kWh",
+          "optional": true
+        },
+        "power_ac": {
+          "domain": "sensor",
+          "key": "marstek_ac_power",
+          "unit": "W",
+          "optional": true
+        },
+        "temperature": {
+          "domain": "sensor",
+          "key": "marstek_min_cell_temperature",
+          "unit": "°C",
+          "optional": true
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "standard",
+      "name": "Venus C",
+      "match": "venus_?c($|_)",
+      "capacity": {
+        "nominal_kwh": 2.56,
+        "reserve_kwh": 0.256
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 6000,
+        "eol_pct": 80
+      }
+    }
+  ]
+}
