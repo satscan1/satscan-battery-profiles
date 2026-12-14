@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "id": "sigenergy.sigenstor",
+  "brand": "sigenergy",
+  "model": "SigenStor",
+  "connections": [
+    {
+      "id": "integration",
+      "integrations": [
+        "sigen"
+      ],
+      "dc_measurement": true,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": "plant_ess_soc",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "%"
+        },
+        "power_dc": {
+          "domain": "sensor",
+          "key": "plant_ess_power",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kW",
+          "charge_sign": "plus"
+        },
+        "energy_charged": {
+          "domain": "sensor",
+          "key": "plant_accumulated_battery_charge_energy",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kWh",
+          "optional": true
+        },
+        "energy_discharged": {
+          "domain": "sensor",
+          "key": "plant_accumulated_battery_discharge_energy",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kWh",
+          "optional": true
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "bat_5_0",
+      "name": "BAT 5.0",
+      "capacity": {
+        "nominal_kwh": 5.2,
+        "reserve_kwh": 0.0,
+        "per_pack": true
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 10000,
+        "eol_pct": 70
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        },
+        "cycles": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        },
+        "eol_pct": {
+          "source": "Sigenergy warranty terms (70 % usable energy after 10 years)",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "bat_8_0",
+      "name": "BAT 8.0",
+      "capacity": {
+        "nominal_kwh": 7.8,
+        "reserve_kwh": 0.0,
+        "per_pack": true
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 10000,
+        "eol_pct": 70
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        },
+        "cycles": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        },
+        "eol_pct": {
+          "source": "Sigenergy warranty terms (70 % usable energy after 10 years)",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "bat_6_0",
+      "name": "BAT 6.0",
+      "capacity": {
+        "nominal_kwh": 5.84,
+        "reserve_kwh": 0.0,
+        "per_pack": true
+      },
+      "warranty": {
+        "years": null,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "bat_10_0",
+      "name": "BAT 10.0",
+      "capacity": {
+        "nominal_kwh": 8.76,
+        "reserve_kwh": 0.0,
+        "per_pack": true
+      },
+      "warranty": {
+        "years": null,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sigenergy SigenStor data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    }
+  ]
+}
