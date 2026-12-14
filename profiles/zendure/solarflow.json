@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "zendure.solarflow",
+  "brand": "zendure",
+  "model": "SolarFlow",
+  "connections": [
+    {
+      "id": "integration",
+      "integrations": [],
+      "dc_measurement": true,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": [
+            "electric_level",
+            "electriclevel"
+          ],
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "%"
+        },
+        "power_dc_charge": {
+          "domain": "sensor",
+          "key": [
+            "output_pack_power",
+            "outputpackpower"
+          ],
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "W"
+        },
+        "power_dc_discharge": {
+          "domain": "sensor",
+          "key": [
+            "pack_input_power",
+            "packinputpower"
+          ],
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "W"
+        },
+        "power_ac": {
+          "domain": "sensor",
+          "key": [
+            "output_home_power",
+            "outputhomepower"
+          ],
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "W",
+          "optional": true
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "2400_ac",
+      "name": "2400 AC (with AB3000X)",
+      "capacity": {
+        "nominal_kwh": 2.88,
+        "reserve_kwh": null,
+        "per_pack": true
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 6000,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Zendure data sheet AB3000X",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Zendure warranty policy",
+          "date": "2026-12-14"
+        },
+        "cycles": {
+          "source": "Zendure manual and product page",
+          "date": "2026-12-14"
+        }
+      }
+    }
+  ]
+}
