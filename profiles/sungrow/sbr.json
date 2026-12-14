@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "id": "sungrow.sbr",
+  "brand": "sungrow",
+  "model": "SBR",
+  "connections": [
+    {
+      "id": "modbus",
+      "integrations": [],
+      "dc_measurement": true,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": "battery_level",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "%"
+        },
+        "power_dc": {
+          "domain": "sensor",
+          "key": "battery_power",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "W",
+          "charge_sign": "minus"
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "sbr064",
+      "name": "SBR064 (6.4 kWh)",
+      "capacity": {
+        "nominal_kwh": 6.4,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "sbr096",
+      "name": "SBR096 (9.6 kWh)",
+      "capacity": {
+        "nominal_kwh": 9.6,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "sbr128",
+      "name": "SBR128 (12.8 kWh)",
+      "capacity": {
+        "nominal_kwh": 12.8,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "sbr160",
+      "name": "SBR160 (16.0 kWh)",
+      "capacity": {
+        "nominal_kwh": 16.0,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "sbr192",
+      "name": "SBR192 (19.2 kWh)",
+      "capacity": {
+        "nominal_kwh": 19.2,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "sbr224",
+      "name": "SBR224 (22.4 kWh)",
+      "capacity": {
+        "nominal_kwh": 22.4,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "sbr256",
+      "name": "SBR256 (25.6 kWh)",
+      "capacity": {
+        "nominal_kwh": 25.6,
+        "reserve_kwh": 0.0
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": null,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sungrow SBR data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    }
+  ]
+}
