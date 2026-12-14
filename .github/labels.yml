@@ -1,0 +1,7 @@
+# The labels of this repository (made in the settings of the repository; the administrator sets them)
+- name: new-device
+  color: "0e8a16"
+  description: A battery that is missing from the list
+- name: tegenstrijdig
+  color: "d93f0b"
+  description: Conflicting reports for the same brand and type, and no factory source found (the field stays empty)
