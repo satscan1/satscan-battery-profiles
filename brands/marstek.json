@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "marstek",
+  "name": "Marstek",
+  "warranty": {
+    "text": {
+      "en": "Marstek warranty: material and manufacturing defects. The terms promise no capacity percentage. Normal wear and use with hardware or software of third parties are excluded. Check your own terms.",
+      "nl": "Garantie van Marstek: materiaal- en fabricagefouten. In de voorwaarden staat geen capaciteitspercentage. Normale slijtage en gebruik met hardware of software van derden zijn uitgesloten. Controleer je eigen voorwaarden.",
+      "de": "Marstek-Garantie: Material- und Fertigungsfehler. Die Bedingungen versprechen keinen Kapazitätsprozentsatz. Normaler Verschleiß und der Einsatz mit Hardware oder Software Dritter sind ausgeschlossen. Prüfe deine eigenen Bedingungen."
+    }
+  }
+}

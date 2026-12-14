@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "huawei",
+  "name": "Huawei",
+  "warranty": {
+    "text": {
+      "en": "According to the data sheet of Huawei, the LUNA2000-S0 has a warranty of 10 years. Check your own terms.",
+      "nl": "Volgens de datasheet van Huawei heeft de LUNA2000-S0 10 jaar garantie. Controleer je eigen voorwaarden.",
+      "de": "Laut Datenblatt von Huawei hat die LUNA2000-S0 10 Jahre Garantie. Prüfe deine eigenen Bedingungen."
+    }
+  }
+}

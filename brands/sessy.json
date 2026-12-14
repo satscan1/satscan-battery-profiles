@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "sessy",
+  "name": "Sessy",
+  "warranty": {
+    "text": {
+      "en": "According to the data sheet of Sessy, the battery has a warranty of 10 years. Check your own terms.",
+      "nl": "Volgens de datasheet van Sessy heeft de batterij 10 jaar garantie. Controleer je eigen voorwaarden.",
+      "de": "Laut Datenblatt von Sessy hat die Batterie 10 Jahre Garantie. Prüfe deine eigenen Bedingungen."
+    }
+  }
+}

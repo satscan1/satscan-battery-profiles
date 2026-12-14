@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "zendure",
+  "name": "Zendure",
+  "warranty": {
+    "text": {
+      "en": "Zendure gives 10 years of warranty on the SolarFlow 2400 AC and on the AB3000X battery (warranty policy of Zendure). Check your own terms.",
+      "nl": "Zendure geeft 10 jaar garantie op de SolarFlow 2400 AC en op de AB3000X-batterij (garantiebeleid van Zendure). Controleer je eigen voorwaarden.",
+      "de": "Zendure gibt 10 Jahre Garantie auf den SolarFlow 2400 AC und auf die Batterie AB3000X (Garantiebedingungen von Zendure). Prüfe deine eigenen Bedingungen."
+    }
+  }
+}

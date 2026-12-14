@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "sigenergy",
+  "name": "Sigenergy",
+  "warranty": {
+    "text": {
+      "en": "Sigenergy gives 10 years of warranty on the SigenStor BAT, with 70 % usable energy left after 10 years (warranty terms of Sigenergy). Check your own terms.",
+      "nl": "Sigenergy geeft 10 jaar garantie op de SigenStor BAT, met 70 % bruikbare energie na 10 jaar (garantievoorwaarden van Sigenergy). Controleer je eigen voorwaarden.",
+      "de": "Sigenergy gibt 10 Jahre Garantie auf die SigenStor BAT, mit 70 % nutzbarer Energie nach 10 Jahren (Garantiebedingungen von Sigenergy). Prüfe deine eigenen Bedingungen."
+    }
+  }
+}

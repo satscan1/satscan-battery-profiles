@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "anker",
+  "name": "Anker SOLIX",
+  "warranty": {
+    "text": {
+      "en": "According to the data sheet of Anker, the Solarbank Max AC has a warranty of 10 years. Check your own terms.",
+      "nl": "Volgens de datasheet van Anker heeft de Solarbank Max AC 10 jaar garantie. Controleer je eigen voorwaarden.",
+      "de": "Laut Datenblatt von Anker hat die Solarbank Max AC 10 Jahre Garantie. Prüfe deine eigenen Bedingungen."
+    }
+  }
+}

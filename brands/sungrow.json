@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "sungrow",
+  "name": "Sungrow",
+  "warranty": {
+    "text": {
+      "en": "According to the data sheet of Sungrow, the SBR battery has a warranty of 10 years. Check your own terms.",
+      "nl": "Volgens de datasheet van Sungrow heeft de SBR-batterij 10 jaar garantie. Controleer je eigen voorwaarden.",
+      "de": "Laut Datenblatt von Sungrow hat die SBR-Batterie 10 Jahre Garantie. Prüfe deine eigenen Bedingungen."
+    }
+  }
+}

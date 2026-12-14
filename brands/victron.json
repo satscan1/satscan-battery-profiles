@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "victron",
+  "name": "Victron",
+  "warranty": {
+    "text": {
+      "en": "The warranty depends on the battery that is connected to the Victron system. Check the terms of the maker of your battery.",
+      "nl": "De garantie hangt af van de batterij die op het Victron-systeem is aangesloten. Controleer de voorwaarden van de maker van je batterij.",
+      "de": "Die Garantie hängt von der Batterie ab, die am Victron-System angeschlossen ist. Prüfe die Bedingungen des Herstellers deiner Batterie."
+    }
+  }
+}
