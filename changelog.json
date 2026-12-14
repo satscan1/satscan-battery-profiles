@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "set_version": 1,
+      "date": "2026-12-14",
+      "change": {
+        "en": "First set: the Marstek models the monitor already measures (Venus E v1/v2, v3, v4, Max and Pro, Venus C, Venus D, B2500).",
+        "nl": "Eerste set: de Marstek-modellen die de monitor al meet (Venus E v1/v2, v3, v4, Max en Pro, Venus C, Venus D, B2500).",
+        "de": "Erster Satz: die Marstek-Modelle, die der Monitor schon misst (Venus E v1/v2, v3, v4, Max und Pro, Venus C, Venus D, B2500)."
+      }
+    },
+    {
+      "set_version": 2,
+      "date": "2026-12-14",
+      "change": {
+        "en": "Zendure SolarFlow 2400 AC and Anker SOLIX Solarbank Max AC (two separate sensors for charging and discharging power).",
+        "nl": "Zendure SolarFlow 2400 AC en Anker SOLIX Solarbank Max AC (twee aparte sensoren voor laad- en ontlaadvermogen).",
+        "de": "Zendure SolarFlow 2400 AC und Anker SOLIX Solarbank Max AC (zwei getrennte Sensoren für Lade- und Entladeleistung)."
+      }
+    },
+    {
+      "set_version": 3,
+      "date": "2026-12-14",
+      "change": {
+        "en": "Sessy, Huawei LUNA2000, Sungrow SBR, Sigenergy SigenStor, Victron GX with Pylontech US5000 and Fox ESS EP5. The numbers that a source of the manufacturer confirms are frozen (also for Zendure and Anker).",
+        "nl": "Sessy, Huawei LUNA2000, Sungrow SBR, Sigenergy SigenStor, Victron GX met Pylontech US5000 en Fox ESS EP5. De getallen die een bron van de fabrikant bevestigt, zijn bevroren (ook bij Zendure en Anker).",
+        "de": "Sessy, Huawei LUNA2000, Sungrow SBR, Sigenergy SigenStor, Victron GX mit Pylontech US5000 und Fox ESS EP5. Die Zahlen, die eine Quelle des Herstellers bestätigt, sind eingefroren (auch bei Zendure und Anker)."
+      }
+    }
+  ]
+}

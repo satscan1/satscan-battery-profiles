@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "set_version": 3,
+  "updated": "2026-12-14",
+  "brands": [
+    "anker",
+    "foxess",
+    "huawei",
+    "marstek",
+    "sessy",
+    "sigenergy",
+    "sungrow",
+    "victron",
+    "zendure"
+  ],
+  "profiles": [
+    {
+      "id": "marstek.venus_e",
+      "file": "profiles/marstek/venus_e.json"
+    },
+    {
+      "id": "marstek.venus_c",
+      "file": "profiles/marstek/venus_c.json"
+    },
+    {
+      "id": "marstek.venus_d",
+      "file": "profiles/marstek/venus_d.json"
+    },
+    {
+      "id": "marstek.b2500",
+      "file": "profiles/marstek/b2500.json"
+    },
+    {
+      "id": "zendure.solarflow",
+      "file": "profiles/zendure/solarflow.json"
+    },
+    {
+      "id": "anker.solarbank",
+      "file": "profiles/anker/solarbank.json"
+    },
+    {
+      "id": "sessy.sessy",
+      "file": "profiles/sessy/sessy.json"
+    },
+    {
+      "id": "huawei.luna2000",
+      "file": "profiles/huawei/luna2000.json"
+    },
+    {
+      "id": "sungrow.sbr",
+      "file": "profiles/sungrow/sbr.json"
+    },
+    {
+      "id": "sigenergy.sigenstor",
+      "file": "profiles/sigenergy/sigenstor.json"
+    },
+    {
+      "id": "victron.gx",
+      "file": "profiles/victron/gx.json"
+    },
+    {
+      "id": "foxess.ep5",
+      "file": "profiles/foxess/ep5.json"
+    }
+  ]
+}
