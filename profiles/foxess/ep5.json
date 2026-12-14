@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "foxess.ep5",
+  "brand": "foxess",
+  "model": "EP5",
+  "connections": [
+    {
+      "id": "modbus",
+      "integrations": [
+        "foxess_modbus"
+      ],
+      "dc_measurement": true,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": "battery_soc",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "%"
+        },
+        "power_dc_charge": {
+          "domain": "sensor",
+          "key": "battery_charge",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kW"
+        },
+        "power_dc_discharge": {
+          "domain": "sensor",
+          "key": "battery_discharge",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kW"
+        },
+        "energy_charged": {
+          "domain": "sensor",
+          "key": "battery_charge_total",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kWh",
+          "optional": true
+        },
+        "energy_discharged": {
+          "domain": "sensor",
+          "key": "battery_discharge_total",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "kWh",
+          "optional": true
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "standard",
+      "name": "EP5",
+      "capacity": {
+        "nominal_kwh": 5.18,
+        "reserve_kwh": 0.518,
+        "per_pack": true
+      },
+      "warranty": {
+        "years": null,
+        "cycles": 6000,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Fox ESS EP5 data sheet (NL/EU)",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Fox ESS EP5 data sheet (NL/EU)",
+          "date": "2026-12-14"
+        },
+        "cycles": {
+          "source": "Fox ESS EP5 data sheet (NL/EU)",
+          "date": "2026-12-14"
+        }
+      }
+    }
+  ]
+}
