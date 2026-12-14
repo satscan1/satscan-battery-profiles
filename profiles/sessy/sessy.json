@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "id": "sessy.sessy",
+  "brand": "sessy",
+  "model": "Sessy",
+  "connections": [
+    {
+      "id": "integration",
+      "integrations": [
+        "sessy"
+      ],
+      "dc_measurement": true,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": "state_of_charge",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "%"
+        },
+        "power_dc_charge": {
+          "domain": "sensor",
+          "key": "charge_power",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "W"
+        },
+        "power_dc_discharge": {
+          "domain": "sensor",
+          "key": "discharge_power",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "W"
+        },
+        "energy_charged": {
+          "domain": "sensor",
+          "key": "charged_energy",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "Wh",
+          "optional": true
+        },
+        "energy_discharged": {
+          "domain": "sensor",
+          "key": "discharged_energy",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "Wh",
+          "optional": true
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "5_kwh",
+      "name": "5 kWh",
+      "capacity": {
+        "nominal_kwh": 5.5,
+        "reserve_kwh": 0.3
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 6000,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sessy data sheet v1",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sessy data sheet v1",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sessy data sheet v1",
+          "date": "2026-12-14"
+        },
+        "cycles": {
+          "source": "Sessy data sheet v1",
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "10_kwh",
+      "name": "10 kWh",
+      "capacity": {
+        "nominal_kwh": 11.0,
+        "reserve_kwh": 0.6
+      },
+      "warranty": {
+        "years": 10,
+        "cycles": 6000,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Sessy data sheet v1",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Sessy data sheet v1",
+          "date": "2026-12-14"
+        },
+        "years": {
+          "source": "Sessy data sheet v1",
+          "date": "2026-12-14"
+        },
+        "cycles": {
+          "source": "Sessy data sheet v1",
+          "date": "2026-12-14"
+        }
+      }
+    }
+  ]
+}
