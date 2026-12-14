@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "victron.gx",
+  "brand": "victron",
+  "model": "GX",
+  "connections": [
+    {
+      "id": "system",
+      "integrations": [
+        "victron_gx",
+        "victron"
+      ],
+      "dc_measurement": true,
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": "system_dc_battery_soc",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "%"
+        },
+        "power_dc": {
+          "domain": "sensor",
+          "key": "system_dc_battery_power",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "charge_sign": "plus"
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "pylontech_us5000",
+      "name": "with Pylontech US5000",
+      "capacity": {
+        "nominal_kwh": 4.8,
+        "reserve_kwh": 0.24,
+        "per_pack": true
+      },
+      "warranty": {
+        "years": null,
+        "cycles": 6000,
+        "eol_pct": null
+      },
+      "frozen": {
+        "nominal_kwh": {
+          "source": "Pylontech US5000 data sheet",
+          "date": "2026-12-14"
+        },
+        "reserve_kwh": {
+          "source": "Pylontech US5000 data sheet",
+          "date": "2026-12-14"
+        },
+        "cycles": {
+          "source": "Pylontech US5000 data sheet",
+          "date": "2026-12-14"
+        }
+      }
+    }
+  ]
+}
