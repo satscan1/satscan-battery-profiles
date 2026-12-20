@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "id": "homewizard",
+  "name": "HomeWizard",
+  "warranty": {
+    "text": {
+      "en": "Check the warranty terms of HomeWizard for your battery.",
+      "nl": "Controleer de garantievoorwaarden van HomeWizard voor je batterij.",
+      "de": "Prüfe die Garantiebedingungen von HomeWizard für deine Batterie."
+    }
+  }
+}

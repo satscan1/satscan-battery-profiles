@@ -32,4 +32,5 @@ The labels are listed in `.github/labels.yml`. The administrator sets the label;
 
 1. Copy a file of a similar model and change it. Keep to the schema (`schema/`).
 2. Add the file to `index.json`, raise `set_version`, and add a line to `changelog.json`.
-3. Run the check of the monitor on the set before you publish it.
+3. Say for each connection what can be measured (`meetbaar`: `dc`, `alleen_ac`, `geen` or `onbekend`). Use `geen` only when it is certain that nothing can be measured; when you do not know, it is `onbekend`. Fill in a temperature only when the exact key is certain from the source code of the integration; leave it out when in doubt.
+4. Run the check of the monitor on the set before you publish it.

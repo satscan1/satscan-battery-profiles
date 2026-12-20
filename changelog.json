@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "entries": [
     {
       "set_version": 1,
@@ -26,6 +26,15 @@
         "en": "Sessy, Huawei LUNA2000, Sungrow SBR, Sigenergy SigenStor, Victron GX with Pylontech US5000 and Fox ESS EP5. The numbers that a source of the manufacturer confirms are frozen (also for Zendure and Anker).",
         "nl": "Sessy, Huawei LUNA2000, Sungrow SBR, Sigenergy SigenStor, Victron GX met Pylontech US5000 en Fox ESS EP5. De getallen die een bron van de fabrikant bevestigt, zijn bevroren (ook bij Zendure en Anker).",
         "de": "Sessy, Huawei LUNA2000, Sungrow SBR, Sigenergy SigenStor, Victron GX mit Pylontech US5000 und Fox ESS EP5. Die Zahlen, die eine Quelle des Herstellers bestätigt, sind eingefroren (auch bei Zendure und Anker)."
+      }
+    },
+    {
+      "set_version": 4,
+      "date": "2026-12-19",
+      "change": {
+        "en": "Schema version 2. Each connection says what can be measured (meetbaar: dc, alleen_ac, geen = certainly nothing, or onbekend = not known) instead of dc_measurement. The temperature is split into the highest and the lowest, with the kind (cell or battery) and, where needed, the conversion. Temperature added for Zendure, Fox ESS, Huawei and Sungrow, and the highest cell for Marstek. New: Hoymiles MS-A2 (provisional), HomeWizard Plug-In Battery and the AECC hub (Voltdeer, Sunpura, Lunergy, SolarCube, TSUN; provisional).",
+        "nl": "Schemaversie 2. Elke aansluiting zegt wat er te meten is (meetbaar: dc, alleen_ac, geen = zeker niets, of onbekend) in plaats van dc_measurement. De temperatuur is gesplitst in de hoogste en de laagste, met de soort (cel of batterij) en waar nodig de omrekening. Temperatuur toegevoegd voor Zendure, Fox ESS, Huawei en Sungrow, en de hoogste cel voor Marstek. Nieuw: Hoymiles MS-A2 (onder voorbehoud), HomeWizard Plug-In Battery en de AECC-hub (Voltdeer, Sunpura, Lunergy, SolarCube, TSUN; onder voorbehoud).",
+        "de": "Schemaversion 2. Jeder Anschluss sagt, was messbar ist (meetbaar: dc, alleen_ac, geen = sicher nichts, oder onbekend = nicht bekannt), statt dc_measurement. Die Temperatur ist in die höchste und die niedrigste aufgeteilt, mit der Art (Zelle oder Batterie) und wo nötig der Umrechnung. Temperatur ergänzt für Zendure, Fox ESS, Huawei und Sungrow sowie die höchste Zelle für Marstek. Neu: Hoymiles MS-A2 (unter Vorbehalt), HomeWizard Plug-In Battery und der AECC-Hub (Voltdeer, Sunpura, Lunergy, SolarCube, TSUN; unter Vorbehalt)."
       }
     }
   ]

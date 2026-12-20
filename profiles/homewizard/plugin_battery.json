@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "id": "homewizard.plugin_battery",
+  "brand": "homewizard",
+  "model": "Plug-In Battery",
+  "connections": [
+    {
+      "id": "integration",
+      "integrations": [
+        "homewizard"
+      ],
+      "meetbaar": "alleen_ac",
+      "roles": {
+        "soc": {
+          "domain": "sensor",
+          "key": "state_of_charge_pct",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "%"
+        },
+        "power_ac": {
+          "domain": "sensor",
+          "key": "active_power_w",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "W",
+          "charge_sign": "plus"
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "standard",
+      "name": "Plug-In Battery",
+      "capacity": {
+        "nominal_kwh": null,
+        "reserve_kwh": null
+      },
+      "warranty": {
+        "years": null,
+        "cycles": null,
+        "eol_pct": null
+      }
+    }
+  ]
+}

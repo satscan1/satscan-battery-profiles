@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "zendure.solarflow",
   "brand": "zendure",
   "model": "SolarFlow",
@@ -7,7 +7,8 @@
     {
       "id": "integration",
       "integrations": [],
-      "dc_measurement": true,
+      "meetbaar": "dc",
+      "soort_temperatuur": "cel",
       "roles": {
         "soc": {
           "domain": "sensor",
@@ -56,6 +57,20 @@
             "unique_id_end"
           ],
           "unit": "W",
+          "optional": true
+        },
+        "cell_temperature_max": {
+          "domain": "sensor",
+          "key": [
+            "max_temp",
+            "maxtemp"
+          ],
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "°C",
+          "convert": "decikelvin",
           "optional": true
         }
       }

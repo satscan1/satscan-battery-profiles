@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "huawei.luna2000",
   "brand": "huawei",
   "model": "LUNA2000",
@@ -10,7 +10,8 @@
         "huawei_solar"
       ],
       "device_match": "(^|_)batteries($|_)",
-      "dc_measurement": true,
+      "meetbaar": "dc",
+      "soort_temperatuur": "batterij",
       "roles": {
         "soc": {
           "domain": "sensor",
@@ -55,6 +56,13 @@
             "unique_id_end"
           ],
           "unit": "kWh",
+          "optional": true
+        },
+        "cell_temperature_max": {
+          "domain": "sensor",
+          "key": "storage_unit_1_battery_temperature",
+          "match": "unique_id_end",
+          "unit": "°C",
           "optional": true
         }
       }

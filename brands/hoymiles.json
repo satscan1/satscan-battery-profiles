@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "id": "hoymiles",
+  "name": "Hoymiles",
+  "warranty": {
+    "text": {
+      "en": "Check the warranty terms of Hoymiles for your battery.",
+      "nl": "Controleer de garantievoorwaarden van Hoymiles voor je batterij.",
+      "de": "Prüfe die Garantiebedingungen von Hoymiles für deine Batterie."
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "sungrow.sbr",
   "brand": "sungrow",
   "model": "SBR",
@@ -7,7 +7,8 @@
     {
       "id": "modbus",
       "integrations": [],
-      "dc_measurement": true,
+      "meetbaar": "dc",
+      "soort_temperatuur": "batterij",
       "roles": {
         "soc": {
           "domain": "sensor",
@@ -27,6 +28,16 @@
           ],
           "unit": "W",
           "charge_sign": "minus"
+        },
+        "cell_temperature_max": {
+          "domain": "sensor",
+          "key": "battery_temperature",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "°C",
+          "optional": true
         }
       }
     }

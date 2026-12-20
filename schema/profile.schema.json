@@ -13,7 +13,7 @@
   "additionalProperties": false,
   "properties": {
     "schema_version": {
-      "const": 1
+      "const": 2
     },
     "id": {
       "type": "string",
@@ -134,7 +134,14 @@
         "charge_sign": {
           "enum": [
             "plus",
-            "minus"
+            "minus",
+            "unknown"
+          ]
+        },
+        "convert": {
+          "enum": [
+            "decikelvin",
+            "tenth"
           ]
         },
         "optional": {
@@ -159,7 +166,7 @@
       "required": [
         "id",
         "integrations",
-        "dc_measurement",
+        "meetbaar",
         "roles"
       ],
       "additionalProperties": false,
@@ -175,10 +182,18 @@
             "pattern": "^[a-z0-9_]+$"
           }
         },
-        "dc_measurement": {
-          "type": [
-            "boolean",
-            "null"
+        "meetbaar": {
+          "enum": [
+            "dc",
+            "alleen_ac",
+            "geen",
+            "onbekend"
+          ]
+        },
+        "soort_temperatuur": {
+          "enum": [
+            "cel",
+            "batterij"
           ]
         },
         "dc_power_source": {
@@ -221,7 +236,10 @@
             "power_ac": {
               "$ref": "#/$defs/role"
             },
-            "temperature": {
+            "cell_temperature_max": {
+              "$ref": "#/$defs/role"
+            },
+            "cell_temperature_min": {
               "$ref": "#/$defs/role"
             }
           }
@@ -254,10 +272,12 @@
           "type": "string",
           "minLength": 1
         },
-        "dc_measurement": {
-          "type": [
-            "boolean",
-            "null"
+        "meetbaar": {
+          "enum": [
+            "dc",
+            "alleen_ac",
+            "geen",
+            "onbekend"
           ]
         },
         "capacity": {

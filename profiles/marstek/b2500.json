@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "marstek.b2500",
   "brand": "marstek",
   "model": "B2500",
@@ -12,7 +12,7 @@
     {
       "id": "voltage_current",
       "integrations": [],
-      "dc_measurement": true,
+      "meetbaar": "dc",
       "dc_power_source": "voltage_times_current",
       "roles": {
         "soc": {
@@ -51,7 +51,7 @@
     {
       "id": "v1",
       "name": "V1",
-      "dc_measurement": false,
+      "meetbaar": "alleen_ac",
       "capacity": {
         "nominal_kwh": null,
         "reserve_kwh": null

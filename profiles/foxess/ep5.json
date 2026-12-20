@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "foxess.ep5",
   "brand": "foxess",
   "model": "EP5",
@@ -9,7 +9,8 @@
       "integrations": [
         "foxess_modbus"
       ],
-      "dc_measurement": true,
+      "meetbaar": "dc",
+      "soort_temperatuur": "cel",
       "roles": {
         "soc": {
           "domain": "sensor",
@@ -56,6 +57,26 @@
             "unique_id_end"
           ],
           "unit": "kWh",
+          "optional": true
+        },
+        "cell_temperature_max": {
+          "domain": "sensor",
+          "key": "bms_cell_temp_high",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "°C",
+          "optional": true
+        },
+        "cell_temperature_min": {
+          "domain": "sensor",
+          "key": "bms_cell_temp_low",
+          "match": [
+            "object_id_end",
+            "unique_id_end"
+          ],
+          "unit": "°C",
           "optional": true
         }
       }

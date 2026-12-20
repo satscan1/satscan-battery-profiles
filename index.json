@@ -1,10 +1,13 @@
 {
-  "schema_version": 1,
-  "set_version": 3,
-  "updated": "2026-12-14",
+  "schema_version": 2,
+  "set_version": 4,
+  "updated": "2026-12-19",
   "brands": [
+    "aecc",
     "anker",
     "foxess",
+    "homewizard",
+    "hoymiles",
     "huawei",
     "marstek",
     "sessy",
@@ -61,6 +64,18 @@
     {
       "id": "foxess.ep5",
       "file": "profiles/foxess/ep5.json"
+    },
+    {
+      "id": "hoymiles.ms_a2",
+      "file": "profiles/hoymiles/ms_a2.json"
+    },
+    {
+      "id": "homewizard.plugin_battery",
+      "file": "profiles/homewizard/plugin_battery.json"
+    },
+    {
+      "id": "aecc.hub",
+      "file": "profiles/aecc/hub.json"
     }
   ]
 }

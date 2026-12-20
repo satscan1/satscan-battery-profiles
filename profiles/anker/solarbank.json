@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "anker.solarbank",
   "brand": "anker",
   "model": "Solarbank",
@@ -9,7 +9,7 @@
       "integrations": [
         "anker_solix_official"
       ],
-      "dc_measurement": true,
+      "meetbaar": "dc",
       "roles": {
         "soc": {
           "domain": "sensor",
