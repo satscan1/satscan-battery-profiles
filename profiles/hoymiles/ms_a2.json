@@ -3,11 +3,6 @@
   "id": "hoymiles.ms_a2",
   "brand": "hoymiles",
   "model": "MS-A2",
-  "notes": {
-    "en": "Provisional: that the battery power is the battery side (DC) has not been confirmed by a real measurement yet, and it is not known whether plus means charging.",
-    "nl": "Onder voorbehoud: dat het batterijvermogen de batterijkant (DC) is, is nog niet met een echte meting bevestigd, en het is niet bekend of plus laden betekent.",
-    "de": "Unter Vorbehalt: Dass die Batterieleistung die Batterieseite (DC) ist, wurde noch nicht durch eine echte Messung bestätigt, und es ist nicht bekannt, ob Plus Laden bedeutet."
-  },
   "connections": [
     {
       "id": "mqtt",
