@@ -3,11 +3,6 @@
   "id": "aecc.hub",
   "brand": "aecc",
   "model": "Hub",
-  "notes": {
-    "en": "Provisional: that the power and the counters are the AC side has not been confirmed by a real measurement yet.",
-    "nl": "Onder voorbehoud: dat het vermogen en de tellers de AC-kant zijn, is nog niet met een echte meting bevestigd.",
-    "de": "Unter Vorbehalt: Dass die Leistung und die Zähler die AC-Seite sind, wurde noch nicht durch eine echte Messung bestätigt."
-  },
   "connections": [
     {
       "id": "integration",
